@@ -33,8 +33,6 @@ On va installer Linux sur windows, et ça prend du temps (mais pas d'inquiétude
 
 Commencer par installer bash pour windows en suivant ce [Tutoriel](https://korben.info/installer-shell-bash-linux-windows-10.html) jusqu'à avoir Ubuntu sur Windows.
 
-![Ubuntu sur windows](./doc/windows-ubuntu.png)
-
 Ensuite executer les commandes suivantes pour être sur qu'on est à jour et installer ce qui manque ainsi que l'outils :
 
 Mise à jour d'ubuntu (pas requis, mais recommandé s'il viens d'être installé)
