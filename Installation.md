@@ -1,11 +1,10 @@
-
-## Prérequis
+# Prérequis
 
 LeekTools utilise [PHP](http://php.net/) et [Composer](https://getcomposer.org/doc/00-intro.md)
 
-Voici quelques tutoriels pour les principaux
+Voici quelques tutoriels pour les principaux OS
 
-#### Ubuntu (Adaptable aux autres distributions en remplaçant apt par le bon gestionnaire de packet)
+## Ubuntu (Adaptable aux autres distributions en remplaçant apt par le bon gestionnaire de packet)
 
 Installation de PHP et composer
 ```bash
@@ -24,11 +23,11 @@ cd LeekTools
 composer install
 ```
 
-#### Mac
+## Mac
 
 J'ai pas de Mac sous la main mais ça devrait pas être trop différent de Linux. Il me semble même que PHP est installé par défaut sur Mac.
 
-#### Windows
+## Windows
 
 On va installer Linux sur windows, et ça prend du temps (mais pas d'inquiétude, il n'y a presque rien à faire, juste à attendre) !
 
